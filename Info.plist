@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>MiVolume</string>
+    <key>CFBundleDisplayName</key>
+    <string>MiVolume</string>
+    <key>CFBundleIdentifier</key>
+    <string>io.github.kyrie-young-wq.mivolume</string>
+    <key>CFBundleExecutable</key>
+    <string>MiVolume</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.2.0</string>
+    <key>CFBundleVersion</key>
+    <string>2026111801</string>
+    <key>CFBundleIconFile</key>
+    <string>MiVolume</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>MiVolume 需要在局域网内发现这台显示器并发送音量指令。</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_airkan._tcp</string>
+    </array>
+</dict>
+</plist>
